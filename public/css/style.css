@@ -1,0 +1,251 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+html, body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Background with Madinah Green Dome */
+.background-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('https://upload.wikimedia.org/wikipedia/commons/e/ee/Green_Dome_Madinah.png') center/contain no-repeat,
+                linear-gradient(180deg, #f8fdf8 0%, #e6f4e6 100%);
+    opacity: 0.08;
+    z-index: -1;
+}
+
+/* Header */
+header {
+    padding: 20px;
+    text-align: left;
+    font-weight: bold;
+    color: #165a32;
+}
+
+/* Arabic Greeting */
+.arabic-text {
+    font-family: 'Scheherazade New', serif;
+    font-size: 2rem;
+    text-align: center;
+    color: #165a32;
+    margin-top: 50px;
+}
+
+/* Occasion Text */
+.occasion-text {
+    max-width: 600px;
+    margin: 15px auto 40px;
+    text-align: center;
+    font-size: 1rem;
+    color: #444;
+}
+
+/* Counter Box */
+.counter-box {
+    background: #165a32;
+    color: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    width: 300px;
+    margin: auto;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+.counter-box h2 {
+    margin-bottom: 10px;
+}
+#global-count {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: "Poppins", sans-serif;
+}
+
+html, body {
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Background with Madinah Green Dome */
+.background-overlay {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    background: url('https://upload.wikimedia.org/wikipedia/commons/e/ee/Green_Dome_Madinah.png') center/contain no-repeat,
+                linear-gradient(180deg, #f8fdf8 0%, #e6f4e6 100%);
+    opacity: 0.08;
+    z-index: -1;
+}
+
+/* Header */
+header {
+    padding: 20px;
+    text-align: left;
+    font-weight: bold;
+    color: #165a32;
+}
+
+/* Arabic Greeting */
+.arabic-text {
+    font-family: 'Scheherazade New', serif;
+    font-size: 2rem;
+    text-align: center;
+    color: #165a32;
+    margin-top: 50px;
+}
+
+/* Occasion Text */
+.occasion-text {
+    max-width: 600px;
+    margin: 15px auto 40px;
+    text-align: center;
+    font-size: 1rem;
+    color: #444;
+}
+
+/* Counter Box */
+.counter-box {
+    background: #165a32;
+    color: #fff;
+    border-radius: 12px;
+    padding: 20px;
+    text-align: center;
+    width: 300px;
+    margin: auto;
+    box-shadow: 0px 4px 8px rgba(0,0,0,0.1);
+}
+.counter-box h2 {
+    margin-bottom: 10px;
+}
+#global-count {
+    font-size: 1.8rem;
+    font-weight: bold;
+}
+
+.start-btn {
+    position: fixed;       /* fixes it in place */
+    top: 50%;              /* move to middle vertically */
+    left: 50%;             /* move to middle horizontally */
+    transform: translate(-50%, -50%); /* perfectly center */
+    background: #165a32;
+    color: white;
+    padding: 12px 25px;
+    border-radius: 25px;
+    text-decoration: none;
+    transition: background 0.3s;
+}
+.start-btn:hover {
+    background: #0f3d23;
+}
+
+
+/* Footer */
+footer {
+    margin-top: auto; /* stick to bottom */
+    padding: 15px;
+    text-align: center;
+    font-size: 0.9rem;
+    background: #5c4033; /* brown */
+    color: white;
+}
+
+
+/* Footer */
+footer {
+    margin-top: auto; /* stick to bottom */
+    padding: 15px;
+    text-align: center;
+    font-size: 0.9rem;
+    background: #5c4033; /* brown */
+    color: white;
+}
+
+/* Counter Page Layout */
+.counter-page {
+    text-align: center;
+    margin-top: 60px;
+}
+
+/* Digital Display */
+.digital-display {
+    font-size: 3rem;
+    font-family: 'Courier New', monospace;
+    background: #165a32;
+    color: white;
+    padding: 15px 30px;
+    border-radius: 10px;
+    margin: 20px auto;
+    width: 300px;
+}
+
+/* Increment Button */
+.increment-btn {
+    background: #165a32;
+    color: white;
+    font-size: 2rem;
+    padding: 25px 40px;
+    border: none;
+    border-radius: 10%;
+    cursor: pointer;
+    margin: 20px 0;
+    transition: background 0.3s;
+}
+.increment-btn:hover {
+    background: #0f3d23;
+}
+
+/* Button Row */
+.button-row {
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+    margin-top: 10px;
+}
+.small-btn {
+    padding: 10px 20px;
+    background: #ddd;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+}
+.small-btn:hover {
+    background: #ccc;
+}
+.save-btn {
+    background: #165a32;
+    color: white;
+}
+.save-btn:hover {
+    background: #0f3d23;
+}
+
+/* Back Link */
+.back-link {
+    display: inline-block;
+    margin-top: 30px;
+    color: #165a32;
+    text-decoration: none;
+}
+.back-link:hover {
+    text-decoration: underline;
+}
